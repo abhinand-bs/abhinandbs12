@@ -68,7 +68,7 @@
     <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhinand-bs&repo=project-raze&bg_color=0d1117&title_color=89DDFF&text_color=ffffff&icon_color=0969da&border_color=0d1117&hide_border=true" alt="Project Raze" />
   </a>
   <a href="https://github.com/abhinand-bs/ai-augmented-decentralized-authentication-system">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhinandbs12&repo=ai-augmented-decentralized-authentication-system&bg_color=0d1117&title_color=89DDFF&text_color=ffffff&icon_color=0969da&border_color=0d1117&hide_border=true" alt="AI Augmented Decentralized Authentication" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhinand-bs&repo=ai-augmented-decentralized-authentication-system&bg_color=0d1117&title_color=89DDFF&text_color=ffffff&icon_color=0969da&border_color=0d1117&hide_border=true" alt="AI Augmented Decentralized Authentication" />
   </a>
 </div>
 
