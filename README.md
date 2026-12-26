@@ -13,14 +13,14 @@
   </p>
 
   <p>
-    <a href="https://www.linkedin.com/in/abhinandbs12/">
+    <a href="https://www.linkedin.com/in/abhinand-bs/">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="mailto:your-email@example.com">
       <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
     <a href="https://github.com/abhinandbs12">
-      <img src="https://komarev.com/ghpvc/?username=abhinandbs12-v2&label=Profile%20Views&color=0969da&style=for-the-badge" alt="Profile Views" />
+      <img src="https://komarev.com/ghpvc/?username=abhinandbs-bs-v2&label=Profile%20Views&color=0969da&style=for-the-badge" alt="Profile Views" />
     </a>
   </p>
 </div>
@@ -65,9 +65,9 @@
   <h2>Selected Projects</h2>
   <br>
   <a href="https://github.com/abhinandbs12/project-raze">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhinandbs12&repo=project-raze&bg_color=0d1117&title_color=89DDFF&text_color=ffffff&icon_color=0969da&border_color=0d1117&hide_border=true" alt="Project Raze" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhinand-bs&repo=project-raze&bg_color=0d1117&title_color=89DDFF&text_color=ffffff&icon_color=0969da&border_color=0d1117&hide_border=true" alt="Project Raze" />
   </a>
-  <a href="https://github.com/abhinandbs12/ai-augmented-decentralized-authentication-system">
+  <a href="https://github.com/abhinand-bs/ai-augmented-decentralized-authentication-system">
     <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhinandbs12&repo=ai-augmented-decentralized-authentication-system&bg_color=0d1117&title_color=89DDFF&text_color=ffffff&icon_color=0969da&border_color=0d1117&hide_border=true" alt="AI Augmented Decentralized Authentication" />
   </a>
 </div>
@@ -78,21 +78,21 @@
   <h2>Open Source Metrics</h2>
   <br>
   <p>
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=abhinandbs12&bg_color=0d1117&title_color=89DDFF&text_color=ffffff&icon_color=0969da&border_color=0d1117&show_icons=true&hide_border=true" alt="Detailed GitHub Stats" />
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=abhinandbs12&bg_color=0d1117&title_color=89DDFF&text_color=ffffff&icon_color=0969da&border_color=0d1117&hide_border=true&layout=compact" alt="Top Languages Used" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=abhinand-bs&bg_color=0d1117&title_color=89DDFF&text_color=ffffff&icon_color=0969da&border_color=0d1117&show_icons=true&hide_border=true" alt="Detailed GitHub Stats" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=abhinand-bs&bg_color=0d1117&title_color=89DDFF&text_color=ffffff&icon_color=0969da&border_color=0d1117&hide_border=true&layout=compact" alt="Top Languages Used" />
   </p>
   <p>
-    <img src="https://streak-stats.demolab.com/?user=abhinandbs12&theme=ocean_dark&hide_border=true" alt="GitHub Contribution Streak" />
+    <img src="https://streak-stats.demolab.com/?user=abhinand-bs&theme=ocean_dark&hide_border=true" alt="GitHub Contribution Streak" />
   </p>
   <br>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhinandbs12/abhinandbs12/output/github-contribution-grid-snake-dark.gif">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abhinandbs12/abhinandbs12/output/github-contribution-grid-snake.gif">
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/abhinandbs12/abhinandbs12/output/github-contribution-grid-snake.gif">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhinand-bs/abhinand-bs/output/github-contribution-grid-snake-dark.gif">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abhinand-bs/abhinand-bs/output/github-contribution-grid-snake.gif">
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/abhinand-bs/abhinand-bs/output/github-contribution-grid-snake.gif">
   </picture>
   <br>
   <p>
-    <img src="https://raw.githubusercontent.com/abhinandbs12/abhinandbs12/output/profile-night-rainbow.svg" alt="3D Isometric Contribution Calendar" />
+    <img src="https://raw.githubusercontent.com/abhinand-bs/abhinand-bs/output/profile-night-rainbow.svg" alt="3D Isometric Contribution Calendar" />
   </p>
 </div>
 
@@ -100,10 +100,10 @@
 
 <div align="center">
   <p>
-    <a href="https://www.linkedin.com/in/abhinandbs12/">
+    <a href="https://www.linkedin.com/in/abhinand-bs/">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="mailto:your-email@example.com">
+    <a href="mailto:abhinandbs12@gmail.com">
       <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
   </p>
